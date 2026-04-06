@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>@ViewBag.Title</title>
+    <head>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    </head>
+    <link href="~/stylesheet.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container">
+        <div class="page-content">
+            <div class="margin-bottom">
+                <div class="flex" id="top-bar-div">
+                    <div class="flex-1 id=app-title-div">
+                        <h1 class="app-title"></h1>
+                        <i class="fa-solid fa-money-bill-trend-up"></i>
+                        Stocks
+                    </div>
+                    <div class="flex-1">Login</div>
+                </div>
+            </div>
+            @RenderBody()
+        </div>
+    </div>
+</body>
+</html>
