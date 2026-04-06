@@ -8,22 +8,29 @@
         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
     </head>
     <link href="~/stylesheet.css" rel="stylesheet" />
+    <script
+  src="https://code.jquery.com/jquery-4.0.0.js"
+  integrity="sha256-9fsHeVnKBvqh3FB2HYu7g2xseAZ5MlN6Kz/qnkASV8U="
+  crossorigin="anonymous"></script>
 </head>
 <body>
     <div class="container">
         <div class="page-content">
             <div class="margin-bottom">
                 <div class="flex" id="top-bar-div">
-                    <div class="flex-1 id=app-title-div">
-                        <h1 class="app-title"></h1>
-                        <i class="fa-solid fa-money-bill-trend-up"></i>
-                        Stocks
+                    <div class="flex-1" id="app-title-div">
+                        <h1 class="app-title">
+                            <i class="fa-solid fa-money-bill-trend-up"></i>
+                            Stocks
+                        </h1>
                     </div>
-                    <div class="flex-1">Login</div>
                 </div>
+
             </div>
+
             @RenderBody()
         </div>
     </div>
+    @await RenderSectionAsync("scripts", required: false)
 </body>
 </html>
