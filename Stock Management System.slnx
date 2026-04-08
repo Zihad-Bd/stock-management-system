@@ -3,4 +3,5 @@
   <Project Path="ServiceContracts/ServiceContracts.csproj" Id="3537df9b-f857-485f-a6b5-32586fa13bc2" />
   <Project Path="Services/Services.csproj" Id="56f4d41e-fc97-4642-9869-d713d4036256" />
   <Project Path="Stock Management System/Stock Management System.csproj" />
+  <Project Path="Tests/Tests.csproj" Id="e26e7576-391f-4ad5-9d79-b06ed90936ea" />
 </Solution>
