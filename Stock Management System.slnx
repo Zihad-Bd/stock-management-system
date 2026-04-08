@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="Entities/Entities.csproj" Id="e78d0fae-93e0-4bd7-b1ce-f3a2f5ef2987" />
   <Project Path="ServiceContracts/ServiceContracts.csproj" Id="3537df9b-f857-485f-a6b5-32586fa13bc2" />
   <Project Path="Services/Services.csproj" Id="56f4d41e-fc97-4642-9869-d713d4036256" />
   <Project Path="Stock Management System/Stock Management System.csproj" />
