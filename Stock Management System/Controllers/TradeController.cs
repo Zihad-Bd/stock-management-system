@@ -1,16 +1,17 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
 using Stock_Management_System.Models;
+using Stock_Management_System.ServiceContracts;
 using Stock_Management_System.Services;
 
 namespace Stock_Management_System.Controllers
 {
     public class TradeController : Controller
     {
-        private readonly FinnhubService _finnhubService;
+        private readonly IFinnhubService _finnhubService;
         private readonly IOptions<TradingOptions> _tradingOptions;
         private readonly IConfiguration _configuration;
-        public TradeController(FinnhubService myService, IOptions<TradingOptions> tradingOptions, IConfiguration configuration)
+        public TradeController(IFinnhubService myService, IOptions<TradingOptions> tradingOptions, IConfiguration configuration)
         {
             _finnhubService = myService;
             _tradingOptions = tradingOptions;
